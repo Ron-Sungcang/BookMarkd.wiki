@@ -1,6 +1,7 @@
 Welcome to the **BookMarkd**! A social networking app that uses Google Books API geared towards book discussion and discovery!
 
 
+
 **Needs and Value**
 
 This product is valuable because it gives a space to discuss and discover books for everyone. It will be a space to share reviews, add friends, and even read free books. This will allow people to connect people with other book lovers in a quick and accessible way.
